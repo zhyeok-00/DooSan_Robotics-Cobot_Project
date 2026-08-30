@@ -18,7 +18,7 @@ Doosan **M0609** 협동로봇과 **OnRobot RG2** 그리퍼로 핸드드립 커�
 
 ## 2. 시연 영상
 
-[![협동 로봇 핸드드립 커피 자동화 시연 영상](./images/project_structure.png)](./videos/협동1_SpiralBucks_최종영상.mp4)
+[![협동 로봇 핸드드립 커피 자동화 시연 영상](./images/demo_thumbnail.png)](./videos/협동1_SpiralBucks_최종영상.mp4)
 
 *이미지를 클릭하면 전체 시연 영상이 열립니다.*
 

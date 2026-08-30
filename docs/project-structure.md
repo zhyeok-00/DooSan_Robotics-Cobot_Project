@@ -7,6 +7,7 @@ DooSan_Robotics_Cobot_Project/
 ├── .github/workflows/       # ROS 비의존 단위 테스트 CI
 ├── docs/                    # 설계·설치·통신 문서
 ├── images/                  # README와 설계 문서 이미지
+├── videos/                  # 프로젝트 시연 영상
 ├── requirements.txt
 └── src/
     ├── rokey/

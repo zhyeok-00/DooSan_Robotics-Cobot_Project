@@ -18,16 +18,11 @@ Doosan **M0609** 협동로봇과 **OnRobot RG2** 그리퍼로 핸드드립 커�
 
 ## 2. 시연 영상
 
-> 시연 영상은 프로젝트 최종 촬영 후 추가할 예정입니다.
->
-> **추가 위치:** 아래 플레이스홀더를 YouTube 또는 GitHub 영상 링크와 대표 이미지로 교체합니다.
+[![협동 로봇 핸드드립 커피 자동화 시연 영상](./images/project_structure.png)](./videos/협동1_SpiralBucks_최종영상.mp4)
 
-<!-- DEMO_VIDEO_START
-[![Robot Hand-Drip Coffee System Demo](./images/demo_thumbnail.png)](https://youtu.be/VIDEO_ID)
-DEMO_VIDEO_END -->
+*이미지를 클릭하면 전체 시연 영상이 열립니다.*
 
-시연 영상에는 `원두 선택 → 원두 투입 → 분쇄 → 필터 투입 → 나선 드립 → 서빙` 전체 사이클과
-그리퍼 파지 실패·통신 두절 복구 화면을 함께 담을 예정입니다.
+시연 영상에는 `원두 선택 → 원두 투입 → 분쇄 → 필터 투입 → 나선 드립 → 서빙` 전체 사이클을 담았습니다.
 
 ## 3. 핵심 성과와 검증 결과
 
@@ -324,6 +319,7 @@ DooSan_Robotics_Cobot_Project/
 ├── README.md
 ├── docs/                 # 설계·설치·통신 상세 문서
 ├── images/               # README 및 설계 이미지
+├── videos/               # 프로젝트 시연 영상
 └── src/
     ├── rokey/            # 팀 자체 구현 ROS 2 패키지
     ├── rg2/              # M0609 + RG2 통합 구성
@@ -359,6 +355,7 @@ DooSan_Robotics_Cobot_Project/
 | `src/onrobot-ros2/` | [ABC-iRobotics/onrobot-ros2](https://github.com/ABC-iRobotics/onrobot-ros2) | MIT (`src/onrobot-ros2/LICENSE`) |
 
 루트 [MIT License](./LICENSE)는 팀 자체 구현 코드에 적용되며 외부 디렉터리의 저작권과 라이선스를 대체하지 않습니다.
+
 ---
 
 <p align="center">

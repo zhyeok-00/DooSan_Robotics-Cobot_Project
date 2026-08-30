@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>rokey</name>
+  <version>1.0.0</version>
+  <description>ROS 2 control and monitoring system for automated hand-drip coffee using a Doosan M0609 and OnRobot RG2.</description>
+  <maintainer email="wodud4143@users.noreply.github.com">Team SPIRAL BUCKS</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>action_msgs</depend>
+  <depend>dsr_msgs2</depend>
+  <depend>dsr_common2</depend>
+  <depend>onrobot_rg_msgs</depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-matplotlib</exec_depend>
+  <exec_depend>python3-tk</exec_depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
